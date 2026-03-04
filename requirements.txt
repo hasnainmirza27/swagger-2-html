@@ -1,0 +1,4 @@
+# No external dependencies required.
+# This script uses only standard Python libraries (json, os, sys).
+# Compatible with Python 3.6+
+# To run: python swagger_to_html.py <swagger_file.json>

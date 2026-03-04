@@ -1,0 +1,15 @@
+# Ignore all files in input and output
+input/*
+output/*
+
+# Except for the samples
+!input/sample_swagger.json
+!output/sample_swagger.html
+
+# Ignore common Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
